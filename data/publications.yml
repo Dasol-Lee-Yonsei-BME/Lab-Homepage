@@ -99,7 +99,7 @@
 - id: in-progress-02
   year: 2026
   status: in_progress
-  stage: under review
+  stage: submitted
   authors: Kyung-Hyun Yu†, Jihoon Yang, Sujeong Park, Sangmin Shim, Minkyung Kim*, Dasol Lee*
   title: Wavelength-resolved spin Hall effect of light at a surface-plasmon-resonance interface for refractive index sensing
   journal: ''
