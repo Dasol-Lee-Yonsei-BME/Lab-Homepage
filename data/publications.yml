@@ -120,7 +120,7 @@
 - id: in-progress-01
   year: 2026
   status: in_progress
-  stage: submitted
+  stage: under review
   authors: Dasol Lee†, Minkyung Kim*
   title: Physics-informed direct readout of anomalous beam shifts in weak measurement
   journal: ''
