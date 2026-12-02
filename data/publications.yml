@@ -120,7 +120,7 @@
 - id: 2026-00
   year: 2026
   authors: Taejun Lee†, Wooju Choi†, Dasol Lee*, Junsuk Rho*
-  title: Atmospheric temperature effects on optimal emissivity spectra in radiative cooling [Invited]
+  title: Atmospheric temperature effects on optimal emissivity spectra in radiative cooling
   journal: Optical Materials Express
   issn: 2159-3930
   volume: '17'
@@ -131,7 +131,7 @@
   image: ''
   highlight: true
   home_highlight: false
-  impact_factor: null
+  impact_factor: 2.6
   jcr_percent: 48
   jcr_category: Optics
   jcr_year: 2025
