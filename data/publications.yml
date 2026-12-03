@@ -695,10 +695,10 @@
   url: 'https://advanced.onlinelibrary.wiley.com/doi/10.1002/adom.202100609'
   image: ''
   highlight: false
-  impact_factor: null
-  jcr_percent: null
-  jcr_category: null
-  jcr_year: null
+  impact_factor: 9.9
+  jcr_percent: 7
+  jcr_category: Optics
+  jcr_year: 2020
 - id: 2021-33
   year: 2021
   authors: Dasol Lee†, Minkyung Kim†, Junsuk Rho*
@@ -746,10 +746,10 @@
   url: 'https://ieeexplore.ieee.org/document/9380216'
   image: ''
   highlight: false
-  impact_factor: null
-  jcr_percent: null
-  jcr_category: null
-  jcr_year: null
+  impact_factor: 4.5
+  jcr_percent: 14
+  jcr_category: Optics
+  jcr_year: 2020
 - id: 2021-archive-06
   year: 2021
   authors: M. Kim†, D. Lee†, S. Son†, Y. Yang, H. Lee*, J. Rho*
@@ -763,10 +763,10 @@
   url: 'https://advanced.onlinelibrary.wiley.com/doi/10.1002/adom.202002226'
   image: ''
   highlight: false
-  impact_factor: null
-  jcr_percent: null
-  jcr_category: null
-  jcr_year: null
+  impact_factor: 9.9
+  jcr_percent: 7
+  jcr_category: Optics
+  jcr_year: 2020
 - id: 2021-archive-07
   year: 2021
   authors: M. Kim, D. Lee, J. Rho*
@@ -780,10 +780,10 @@
   url: 'https://onlinelibrary.wiley.com/doi/10.1002/lpor.202100138'
   image: ''
   highlight: false
-  impact_factor: null
-  jcr_percent: null
-  jcr_category: null
-  jcr_year: null
+  impact_factor: 13.1
+  jcr_percent: 4
+  jcr_category: Optics
+  jcr_year: 2020
 - id: 2021-archive-08
   year: 2021
   authors: D. Lee†, M. Kim†, J. Lee, B. Ko, H. J. Park*, J. Rho*
@@ -797,10 +797,10 @@
   url: 'https://www.osapublishing.org/oe/fulltext.cfm?uri=oe-29-14-21458&id=452710'
   image: ''
   highlight: false
-  impact_factor: null
-  jcr_percent: null
-  jcr_category: null
-  jcr_year: null
+  impact_factor: 3.9
+  jcr_percent: 20
+  jcr_category: Optics
+  jcr_year: 2020
 - id: 2021-archive-09
   year: 2021
   authors: S. So†, D. Lee†, T. Badloe†, J. Rho*
@@ -814,10 +814,10 @@
   url: 'https://opg.optica.org/ome/fulltext.cfm?uri=ome-11-7-1863'
   image: ''
   highlight: false
-  impact_factor: null
-  jcr_percent: null
-  jcr_category: null
-  jcr_year: null
+  impact_factor: 3.4
+  jcr_percent: 26
+  jcr_category: Optics
+  jcr_year: 2020
 - id: 2021-archive-10
   year: 2021
   authors: M. Kim†, D. Lee†, Y. Yang, J. Rho*
@@ -831,10 +831,10 @@
   url: 'https://www.oejournal.org/oea/article/doi/10.29026/oea.2021.200006'
   image: ''
   highlight: false
-  impact_factor: null
-  jcr_percent: null
-  jcr_category: null
-  jcr_year: null
+  impact_factor: 9.7
+  jcr_percent: 8
+  jcr_category: Optics
+  jcr_year: 2020
 - id: 2021-archive-11
   year: 2021
   authors: D. Lee†, M. Go†, M. Kim, J. Jang, C. Choi, J. K. Kim*, J. Rho*
@@ -848,10 +848,10 @@
   url: 'https://www.nature.com/articles/s41378-020-00237-8'
   image: ''
   highlight: false
-  impact_factor: null
-  jcr_percent: null
-  jcr_category: null
-  jcr_year: null
+  impact_factor: 7.1
+  jcr_percent: 5
+  jcr_category: Instruments & Instrumentation
+  jcr_year: 2020
 - id: 2021-archive-12
   year: 2021
   authors: M. Kim†, D. Lee†, H. Cho†, B. Min*, J. Rho*
@@ -865,10 +865,10 @@
   url: 'https://onlinelibrary.wiley.com/doi/abs/10.1002/lpor.202000393'
   image: ''
   highlight: false
-  impact_factor: null
-  jcr_percent: null
-  jcr_category: null
-  jcr_year: null
+  impact_factor: 13.1
+  jcr_percent: 4
+  jcr_category: Optics
+  jcr_year: 2020
 - id: 2021-archive-13
   year: 2021
   authors: D. Lee†, M. Go†, S. Son†, M. Kim, T. Badloe, H. Lee*, J. K. Kim*, J. Rho*
@@ -882,10 +882,10 @@
   url: 'https://www.sciencedirect.com/science/article/abs/pii/S2211285520310028'
   image: ''
   highlight: false
-  impact_factor: null
-  jcr_percent: null
-  jcr_category: null
-  jcr_year: null
+  impact_factor: 17.9
+  jcr_percent: 5
+  jcr_category: Materials Science, Multidisciplinary
+  jcr_year: 2020
 - id: 2020-archive-01
   year: 2020
   authors: I. Kim, D. Lee, J. Rho*
@@ -899,10 +899,10 @@
   url: 'https://www.jove.com/t/61334/demonstration-spin-multiplexed-direction-multiplexed-all-dielectric'
   image: ''
   highlight: false
-  impact_factor: null
-  jcr_percent: null
-  jcr_category: null
-  jcr_year: null
+  impact_factor: 1.2
+  jcr_percent: 63
+  jcr_category: Multidisciplinary Sciences
+  jcr_year: 2019
 - id: 2020-archive-02
   year: 2020
   authors: M. Kim†, D. Lee†, B. Ko, J. Rho*
@@ -916,10 +916,10 @@
   url: 'https://pubs.aip.org/aip/app/article/5/6/066106/123548/Diffraction-induced-enhancement-of-optical-spin'
   image: ''
   highlight: false
-  impact_factor: null
-  jcr_percent: null
-  jcr_category: null
-  jcr_year: null
+  impact_factor: 4.9
+  jcr_percent: 13
+  jcr_category: Optics
+  jcr_year: 2019
 - id: 2020-archive-03
   year: 2020
   authors: D. Lee†, J. Gwak†, T. Badloe, S. Palomba, J. Rho*
@@ -967,10 +967,10 @@
   url: 'https://pubs.acs.org/apchd5/article-abstract/6/10/2530/1382235/Observation-of-Enhanced-Optical-Spin-Hall-Effect?redirectedFrom=fulltext'
   image: ''
   highlight: false
-  impact_factor: null
-  jcr_percent: null
-  jcr_category: null
-  jcr_year: null
+  impact_factor: 7.1
+  jcr_percent: 6
+  jcr_category: Optics
+  jcr_year: 2018
 - id: 2019-archive-03
   year: 2019
   authors: M. Kim†, W. Gao†, D. Lee, T. Ha, T. Kim, S. Zhang, J. Rho*
@@ -984,10 +984,10 @@
   url: 'https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adom.201900900'
   image: ''
   highlight: false
-  impact_factor: null
-  jcr_percent: null
-  jcr_category: null
-  jcr_year: null
+  impact_factor: 7.1
+  jcr_percent: 7
+  jcr_category: Optics
+  jcr_year: 2018
 - id: 2019-archive-04
   year: 2019
   authors: D. Lee, Y. Yang, G. Yoon, M. Kim, J. Rho*
@@ -1001,10 +1001,10 @@
   url: 'https://pubs.aip.org/aip/apl/article-abstract/115/10/101102/37242/Resolution-enhancement-of-fluorescence-microscopy?redirectedFrom=fulltext'
   image: ''
   highlight: false
-  impact_factor: null
-  jcr_percent: null
-  jcr_category: null
-  jcr_year: null
+  impact_factor: 3.5
+  jcr_percent: 21
+  jcr_category: Physics, Applied
+  jcr_year: 2018
 - id: 2019-archive-05
   year: 2019
   authors: D. Lee, M. Kim, J. Kim, H. Hong, T. Badloe, D. S. Kim, J. Rho*
@@ -1018,10 +1018,10 @@
   url: 'https://opg.optica.org/ome/fulltext.cfm?uri=ome-9-8-3248'
   image: ''
   highlight: false
-  impact_factor: null
-  jcr_percent: null
-  jcr_category: null
-  jcr_year: null
+  impact_factor: 2.7
+  jcr_percent: 36
+  jcr_category: Optics
+  jcr_year: 2018
 - id: 2019-archive-06
   year: 2019
   authors: M. Kim, D. Lee, D. Lee, J. Rho*
@@ -1035,10 +1035,10 @@
   url: 'https://journals.aps.org/prb/abstract/10.1103/PhysRevB.99.235423'
   image: ''
   highlight: false
-  impact_factor: null
-  jcr_percent: null
-  jcr_category: null
-  jcr_year: null
+  impact_factor: 3.7
+  jcr_percent: 19
+  jcr_category: Physics, Applied
+  jcr_year: 2018
 - id: 2019-archive-07
   year: 2019
   authors: G. Yoon, D. Lee, J. Rho*
@@ -1052,10 +1052,10 @@
   url: 'https://www.jove.com/t/59066/demonstration-equal-intensity-beam-generation-dielectric'
   image: ''
   highlight: false
-  impact_factor: null
-  jcr_percent: null
-  jcr_category: null
-  jcr_year: null
+  impact_factor: 1.1
+  jcr_percent: 59
+  jcr_category: Multidisciplinary Sciences
+  jcr_year: 2018
 - id: 2019-archive-08
   year: 2019
   authors: J. Mun†, D. Lee†, S. So†, T. Badloe, J. Rho*
@@ -1069,10 +1069,10 @@
   url: 'https://www.tandfonline.com/doi/abs/10.1080/05704928.2018.1467438?journalCode=laps20'
   image: ''
   highlight: false
-  impact_factor: null
-  jcr_percent: null
-  jcr_category: null
-  jcr_year: null
+  impact_factor: 2.9
+  jcr_percent: 23
+  jcr_category: Spectroscopy
+  jcr_year: 2018
 - id: 2019-archive-09
   year: 2019
   authors: M. A. Ansari†, I. Kim†, D. Lee, M. H. Waseem, M. Zubair, N. Mahmood, T. Badloe, S. Yerci*, T. Tauqeer*, M. Q. Mehmood*, J. Rho*
@@ -1086,10 +1086,10 @@
   url: 'https://onlinelibrary.wiley.com/doi/abs/10.1002/lpor.201900065'
   image: ''
   highlight: false
-  impact_factor: null
-  jcr_percent: null
-  jcr_category: null
-  jcr_year: null
+  impact_factor: 9.1
+  jcr_percent: 5
+  jcr_category: Optics
+  jcr_year: 2018
 - id: 2019-archive-10
   year: 2019
   authors: B. Ko, D. Lee, T. Badloe, J. Rho*
@@ -1103,10 +1103,10 @@
   url: 'https://www.mdpi.com/1996-1073/12/1/89'
   image: ''
   highlight: false
-  impact_factor: null
-  jcr_percent: null
-  jcr_category: null
-  jcr_year: null
+  impact_factor: 2.7
+  jcr_percent: 54
+  jcr_category: Energy & Fuels
+  jcr_year: 2018
 - id: 2018-archive-01
   year: 2018
   authors: N. Mahmood†, I. Kim†, M. Q. Mehmood†, H. Jeong†, A. Akbar, D. Lee, M. Saleem, M. Zubair, M. S. Anwar*, F. A. Tahir*, J. Rho*
@@ -1120,10 +1120,10 @@
   url: 'https://pubs.rsc.org/nr/article-abstract/10/38/18323/611958/Polarisation-insensitive-multifunctional?redirectedFrom=fulltext#!divAbstract'
   image: ''
   highlight: false
-  impact_factor: null
-  jcr_percent: null
-  jcr_category: null
-  jcr_year: null
+  impact_factor: 7.2
+  jcr_percent: 10
+  jcr_category: Physics, Applied
+  jcr_year: 2017
 - id: 2018-archive-02
   year: 2018
   authors: D. Lee, S. Y. Han, Y. Jung, D. M. Nguyen, G. Yoon, J. Mun, J. Chae, J. H. Lee, J. G. Ok, G. Y. Jung, H. J. Park, K. Kim*, J. Rho*
@@ -1137,10 +1137,10 @@
   url: 'https://www.nature.com/articles/s41598-018-30835-6'
   image: ''
   highlight: false
-  impact_factor: null
-  jcr_percent: null
-  jcr_category: null
-  jcr_year: null
+  impact_factor: 4.1
+  jcr_percent: 18
+  jcr_category: Multidisciplinary Sciences
+  jcr_year: 2017
 - id: 2018-archive-03
   year: 2018
   authors: G. Yoon, D. Lee, K. T. Nam, J. Rho*
@@ -1154,10 +1154,10 @@
   url: 'https://pubs.acs.org/ancac3/article-abstract/12/7/6421/1454744/Crypto-Display-in-Dual-Mode-Metasurfaces-by?redirectedFrom=fulltext'
   image: ''
   highlight: false
-  impact_factor: null
-  jcr_percent: null
-  jcr_category: null
-  jcr_year: null
+  impact_factor: 13.7
+  jcr_percent: 4
+  jcr_category: Materials Science, Multidisciplinary
+  jcr_year: 2017
 - id: 2018-archive-04
   year: 2018
   authors: D. Lee†, Y. D. Kim†, M. Kim, S. So, H.-J. Choi, J. Mun, D. M. Nguyen, T. Badloe, J. Ok, K. Kim, H. Lee*, J. Rho*
@@ -1171,10 +1171,10 @@
   url: 'https://pubs.acs.org/apchd5/article-abstract/5/7/2549/1265341/Realization-of-Wafer-Scale-Hyperlens-Device-for?redirectedFrom=fulltext'
   image: ''
   highlight: false
-  impact_factor: null
-  jcr_percent: null
-  jcr_category: null
-  jcr_year: null
+  impact_factor: 6.9
+  jcr_percent: 7
+  jcr_category: Optics
+  jcr_year: 2017
 - id: 2018-archive-05
   year: 2018
   authors: G. Yoon, D. Lee, K. T. Nam, J. Rho*
@@ -1188,10 +1188,10 @@
   url: 'https://www.nature.com/articles/s41598-018-27876-2'
   image: ''
   highlight: false
-  impact_factor: null
-  jcr_percent: null
-  jcr_category: null
-  jcr_year: null
+  impact_factor: 4.1
+  jcr_percent: 18
+  jcr_category: Multidisciplinary Sciences
+  jcr_year: 2017
 - id: 2018-archive-06
   year: 2018
   authors: M. Kim†, I. Kim†, J. Jang†, D. Lee, K. T. Nam, J. Rho*
@@ -1205,10 +1205,10 @@
   url: 'https://www.mdpi.com/2076-3417/8/6/982'
   image: ''
   highlight: false
-  impact_factor: null
-  jcr_percent: null
-  jcr_category: null
-  jcr_year: null
+  impact_factor: 1.7
+  jcr_percent: 52
+  jcr_category: Physics, Applied
+  jcr_year: 2017
 - id: 2018-archive-07
   year: 2018
   authors: G. Yoon, D. Lee, K. T. Nam, J. Rho*
@@ -1222,10 +1222,10 @@
   url: 'https://pubs.acs.org/apchd5/article-abstract/5/5/1643/1243355/Pragmatic-Metasurface-Hologram-at-Visible?redirectedFrom=fulltext'
   image: ''
   highlight: false
-  impact_factor: null
-  jcr_percent: null
-  jcr_category: null
-  jcr_year: null
+  impact_factor: 6.9
+  jcr_percent: 7
+  jcr_category: Optics
+  jcr_year: 2017
 - id: 2018-archive-08
   year: 2018
   authors: S. So†, M. Kim†, D. Lee†, D. M. Nguyen, J. Rho*
@@ -1239,10 +1239,10 @@
   url: 'https://www.tandfonline.com/doi/abs/10.1080/05704928.2017.1323309?journalCode=laps20'
   image: ''
   highlight: false
-  impact_factor: null
-  jcr_percent: null
-  jcr_category: null
-  jcr_year: null
+  impact_factor: 2.8
+  jcr_percent: 16
+  jcr_category: Instruments & Instrumentation
+  jcr_year: 2017
 - id: 2017-archive-01
   year: 2017
   authors: Z. Li†, I. Kim†, L. Zhang†, M. Q. Mehmood†, S. Anwar, M. Saleem, D. Lee, K. T. Nam, S. Zhang, B. Luk’yanchuk, G. Zhang*, J. Rho*, C.-W. Qiu*
@@ -1256,10 +1256,10 @@
   url: 'https://pubs.acs.org/ancac3/article-abstract/11/9/9382/744548/Dielectric-Meta-Holograms-Enabled-with-Dual?redirectedFrom=fulltext'
   image: ''
   highlight: false
-  impact_factor: null
-  jcr_percent: null
-  jcr_category: null
-  jcr_year: null
+  impact_factor: 13.9
+  jcr_percent: 3
+  jcr_category: Chemistry, Physical
+  jcr_year: 2016
 - id: 2017-archive-02
   year: 2017
   authors: D. Lee†, M. Kim†, S. So†, I. Kim, G. Yoon, K. Kim, J. Rho*
@@ -1273,10 +1273,10 @@
   url: 'https://www.jove.com/t/55968/demonstration-hyperlens-integrated-microscope-super-resolution'
   image: ''
   highlight: false
-  impact_factor: null
-  jcr_percent: null
-  jcr_category: null
-  jcr_year: null
+  impact_factor: 1.2
+  jcr_percent: 43
+  jcr_category: Multidisciplinary Sciences
+  jcr_year: 2016
 - id: 2017-archive-03
   year: 2017
   authors: S. A. Jalil, M. Akram, G. Yoon, A. Khalid, D. Lee, N. Raeis-Hosseini, S. So, I. Kim, Q. S. Ahmed, J. Rho*, M. Q. Mehmood*
@@ -1290,10 +1290,10 @@
   url: 'https://iopscience.iop.org/article/10.1088/0256-307X/34/8/088102'
   image: ''
   highlight: false
-  impact_factor: null
-  jcr_percent: null
-  jcr_category: null
-  jcr_year: null
+  impact_factor: 0.8
+  jcr_percent: 69
+  jcr_category: Physics, Multidisciplinary
+  jcr_year: 2016
 - id: 2017-archive-04
   year: 2017
   authors: D. M. Nguyen, D. Lee, J. Rho*
@@ -1307,10 +1307,10 @@
   url: 'https://www.nature.com/articles/s41598-017-02847-1'
   image: ''
   highlight: false
-  impact_factor: null
-  jcr_percent: null
-  jcr_category: null
-  jcr_year: null
+  impact_factor: 4.3
+  jcr_percent: 15
+  jcr_category: Multidisciplinary Sciences
+  jcr_year: 2016
 - id: 2017-archive-05
   year: 2017
   authors: M. Byun†, D. Lee†, M. Kim, Y. D. Kim, K. Kim, J. Ok, J. Rho*, H. Lee*
@@ -1324,10 +1324,10 @@
   url: 'https://www.nature.com/articles/srep46314'
   image: ''
   highlight: false
-  impact_factor: null
-  jcr_percent: null
-  jcr_category: null
-  jcr_year: null
+  impact_factor: 4.3
+  jcr_percent: 15
+  jcr_category: Multidisciplinary Sciences
+  jcr_year: 2016
 - id: 2015-archive-01
   year: 2015
   authors: Y. Ryu†, Y. Shin†, D. Lee, J. Y. Altarejos, E. Chung*, H.-S. Kwon*
@@ -1341,7 +1341,7 @@
   url: 'https://opg.optica.org/boe/fulltext.cfm?uri=boe-6-1-191'
   image: ''
   highlight: false
-  impact_factor: null
-  jcr_percent: null
-  jcr_category: null
-  jcr_year: null
+  impact_factor: 3.6
+  jcr_percent: 10
+  jcr_category: Optics
+  jcr_year: 2014
