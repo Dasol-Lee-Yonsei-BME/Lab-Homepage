@@ -880,7 +880,14 @@ def publication_metrics(p):
     if p.get('impact_factor') not in (None, ''):
         chips.append(f'<span class="metric if">IF {esc(p["impact_factor"])}</span>')
     if p.get('jcr_percent') not in (None, ''):
-        chips.append(f'<span class="metric jcr">JCR {esc(p["jcr_percent"])}%</span>')
+        try:
+            jcr_value = float(p["jcr_percent"])
+        except (TypeError, ValueError):
+            jcr_value = None
+        tier = ''
+        if jcr_value is not None:
+            tier = ' top1' if jcr_value <= 1 else ' top5' if jcr_value <= 5 else ' top10' if jcr_value <= 10 else ''
+        chips.append(f'<span class="metric jcr{tier}">JCR {esc(p["jcr_percent"])}%</span>')
     if p.get('jcr_category'):
         label = esc(p['jcr_category'])
         if p.get('jcr_year') not in (None, ''):
