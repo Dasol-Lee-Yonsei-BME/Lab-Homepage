@@ -933,10 +933,10 @@
   url: 'https://pubs.rsc.org/na/article/2/2/605/649100/Metasurfaces-based-imaging-and-applications-from'
   image: ''
   highlight: false
-  impact_factor: null
-  jcr_percent: null
-  jcr_category: null
-  jcr_year: null
+  impact_factor: 4.6
+  jcr_percent: 34
+  jcr_category: Materials Science, Multidisciplinary
+  jcr_year: 2020
 - id: 2019-archive-01
   year: 2019
   authors: G. Yoon†, J. Kim†, J. Mun, D. Lee, K. T. Nam, J. Rho*
@@ -950,10 +950,10 @@
   url: 'https://www.nature.com/articles/s42005-019-0232-7'
   image: ''
   highlight: false
-  impact_factor: null
-  jcr_percent: null
-  jcr_category: null
-  jcr_year: null
+  impact_factor: 4.7
+  jcr_percent: 12
+  jcr_category: Physics, Multidisciplinary
+  jcr_year: 2019
 - id: 2019-archive-02
   year: 2019
   authors: M. Kim†, D. Lee†, T. H. Kim, Y. Yang, H. J. Park, J. Rho*
