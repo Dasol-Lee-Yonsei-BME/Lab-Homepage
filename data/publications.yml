@@ -78,7 +78,7 @@
 - id: in-progress-04
   year: 2026
   status: in_progress
-  stage: under review
+  stage: under revision
   authors: Jihoon Yang†, Kyung-Hyun Yu†, Sangmin Shim, Minkyung Kim*, Dasol Lee*
   title: Dual-color metasurface for spatially matched light-sheet illumination
   journal: ''
