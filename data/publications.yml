@@ -26,6 +26,7 @@
 # Manuscripts in progress (status: in_progress):
 #   stage: submitted / under review -> the journal is not shown, even if filled in.
 #   stage: accepted                 -> the card shows "journal (ISSN) · accepted".
+#   Order: papers whose last corresponding author is Dasol Lee come first, the others after them.
 #   Once the publication date is known, turn the entry into a regular paper
 #   (remove status and stage, fill in date) so it moves to its year section.
 #
@@ -39,27 +40,6 @@
   stage: submitted
   authors: Kyung-Hyun Yu†, Jihoon Yang†, Wooju Choi, Sangmin Shim, Minkyung Kim*, Dasol Lee*
   title: Isotropic second-order differentiation with high numerical aperture and high output intensity in type-I hyperbolic media
-  journal: ''
-  issn: ''
-  volume: '-'
-  issue: '-'
-  pages: '-'
-  date: ''
-  url: ''
-  image: ''
-  highlight: false
-  home_highlight: false
-  impact_factor: null
-  jcr_percent: null
-  jcr_category: ''
-  jcr_year: null
-
-- id: in-progress-05
-  year: 2026
-  status: in_progress
-  stage: under revision
-  authors: Donghwan Ko†, Dasol Lee, Byungjo Jung*
-  title: Optical and thermal characterization of an optical fiber-coupled interstitial probe for deep-tissue photobiomodulation
   journal: ''
   issn: ''
   volume: '-'
@@ -102,6 +82,27 @@
   stage: submitted
   authors: Kyung-Hyun Yu†, Jihoon Yang, Sujeong Park, Sangmin Shim, Minkyung Kim*, Dasol Lee*
   title: Wavelength-resolved spin Hall effect of light at a surface-plasmon-resonance interface
+  journal: ''
+  issn: ''
+  volume: '-'
+  issue: '-'
+  pages: '-'
+  date: ''
+  url: ''
+  image: ''
+  highlight: false
+  home_highlight: false
+  impact_factor: null
+  jcr_percent: null
+  jcr_category: ''
+  jcr_year: null
+
+- id: in-progress-05
+  year: 2026
+  status: in_progress
+  stage: under revision
+  authors: Donghwan Ko†, Dasol Lee, Byungjo Jung*
+  title: Optical and thermal characterization of an optical fiber-coupled interstitial probe for deep-tissue photobiomodulation
   journal: ''
   issn: ''
   volume: '-'
