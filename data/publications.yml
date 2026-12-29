@@ -97,6 +97,48 @@
   jcr_category: ''
   jcr_year: null
 
+- id: in-progress-07
+  year: 2026
+  status: in_progress
+  stage: in preparation
+  authors: Kyung-Hyun Yu†, Wooju Choi, Jihoon Yang, Doyoon Kim, Minkyung Kim*, Dasol Lee*
+  title: Optical analog computing for image processing
+  journal: ''
+  issn: ''
+  volume: '-'
+  issue: '-'
+  pages: '-'
+  date: ''
+  url: ''
+  image: ''
+  highlight: false
+  home_highlight: false
+  impact_factor: null
+  jcr_percent: null
+  jcr_category: ''
+  jcr_year: null
+
+- id: in-progress-08
+  year: 2026
+  status: in_progress
+  stage: in preparation
+  authors: Jihoon Yang†, Kyung-Hyun Yu, Wooju Choi, Jiachen Zhou, Myeongsu Seong*, Minkyung Kim*, Dasol Lee*
+  title: Metasurface-based optics for biomedical imaging
+  journal: ''
+  issn: ''
+  volume: '-'
+  issue: '-'
+  pages: '-'
+  date: ''
+  url: ''
+  image: ''
+  highlight: false
+  home_highlight: false
+  impact_factor: null
+  jcr_percent: null
+  jcr_category: ''
+  jcr_year: null
+
 - id: in-progress-05
   year: 2026
   status: in_progress
